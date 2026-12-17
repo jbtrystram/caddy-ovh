@@ -12,4 +12,4 @@ podman run -p 80:80 -p 443:443 ghcr.io/jbtrystram/caddy-ovh
 
 This image is built weekly from the Containerfile in this repository.
 
-Last build: Never built
+Last build: 2026-12-17
